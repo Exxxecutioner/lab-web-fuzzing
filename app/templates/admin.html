@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Painel Administrativo</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <h1>Painel Administrativo — Acme Corp</h1>
+    </header>
+    <main>
+        <p>Área restrita. Esta página não deveria estar acessível sem autenticação.</p>
+        <p>Status do sistema: <strong>OK</strong></p>
+        <p>Flag: <code>{{ flag }}</code></p>
+    </main>
+</body>
+</html>

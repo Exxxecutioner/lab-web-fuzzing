@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Portal Interno</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <h1>Acme Corp — Rede Interna</h1>
+    </header>
+    <main>
+        <p>Você acessou o vhost interno da aplicação.</p>
+        <p>Esta página só é servida quando o header <code>Host</code> corresponde ao ambiente interno.</p>
+        <p>Flag: <code>{{ flag }}</code></p>
+    </main>
+</body>
+</html>

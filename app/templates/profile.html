@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Perfil do Usuário</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <h1>Perfil do Usuário</h1>
+    </header>
+    <main>
+        <p>ID: {{ user.id }}</p>
+        <p>Nome: {{ user.name }}</p>
+        <p>Email: {{ user.email }}</p>
+        {% if extra %}
+        <hr>
+        <h2>Informações estendidas (modo debug)</h2>
+        <p>Role: {{ extra.role }}</p>
+        <p>Permissões: {{ extra.permissions }}</p>
+        <p>Flag: <code>{{ extra.flag }}</code></p>
+        {% endif %}
+    </main>
+</body>
+</html>
