@@ -37,16 +37,9 @@ A aplicação ficará disponível em:
 http://localhost:8081
 ```
 
-> **Atenção:** a porta usada é `8081`, não `8080` (que normalmente é a porta padrão do proxy do Burp Suite).
-
 Para derrubar o ambiente:
 
 ```bash
 docker compose down
 ```
 
-## Como usar
-
-Configure seu proxy de interceptação (Burp Suite, por exemplo) apontando o navegador para `http://localhost:8081`, e utilize suas ferramentas de fuzzing contra esse alvo.
-
-Não há dicas de solução neste README — a descoberta faz parte do exercício. Bom fuzzing!
