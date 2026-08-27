@@ -1,16 +1,16 @@
 import io
-import os
+import secrets
 import zipfile
 
 from flask import Flask, Response, render_template, request, send_file
 
 app = Flask(__name__)
 
-FLAG_DIRECTORY = os.environ.get("FLAG_DIRECTORY", "flag{missing_env_var}")
-FLAG_HIDDEN_FILES = os.environ.get("FLAG_HIDDEN_FILES", "flag{missing_env_var}")
-FLAG_PARAMETER = os.environ.get("FLAG_PARAMETER", "flag{missing_env_var}")
-FLAG_VHOST = os.environ.get("FLAG_VHOST", "flag{missing_env_var}")
-FLAG_WILDCARD = os.environ.get("FLAG_WILDCARD", "flag{missing_env_var}")
+FLAG_DIRECTORY = f"flag{{directory_fuzzing_{secrets.token_hex(4)}}}"
+FLAG_HIDDEN_FILES = f"flag{{hidden_files_{secrets.token_hex(4)}}}"
+FLAG_PARAMETER = f"flag{{parameter_fuzzing_{secrets.token_hex(4)}}}"
+FLAG_VHOST = f"flag{{vhost_fuzzing_{secrets.token_hex(4)}}}"
+FLAG_WILDCARD = f"flag{{calibrate_filters_{secrets.token_hex(4)}}}"
 
 MOCK_USERS = {
     "1": {"id": "1", "name": "Alice Silva", "email": "alice@acme.corp"},

@@ -47,6 +47,8 @@ Para derrubar o ambiente ao final:
 docker compose down
 ```
 
+> **Atenção:** as flags são geradas automaticamente quando o container sobe, e são únicas para a sua execução — elas não são as mesmas que aparecem em capturas de tela ou anotações de outros colegas. Evite derrubar o container (`docker compose down`) no meio do exercício: reiniciar gera flags novas.
+
 ## Roteiro sugerido
 
 Os cenários são independentes entre si, mas recomendamos seguir esta ordem:
